@@ -1,6 +1,6 @@
 import { AlertCircle } from 'lucide-react';
 import type { LabelHTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
+import { cn } from '@/lib/cn';
 
 export function Label({ className, ...props }: LabelHTMLAttributes<HTMLLabelElement>) {
   const { htmlFor, ...rest } = props;

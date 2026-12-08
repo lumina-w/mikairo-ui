@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import * as patterns from './molecules.catalog';
-import * as loader from './mikairo-loader.catalog';
+import * as patterns from '@/components/molecules/molecules.catalog';
+import * as loader from '@/components/molecules/mikairo-loader.catalog';
 
 const meta = {
   title: 'Molecules',

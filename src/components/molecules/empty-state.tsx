@@ -1,8 +1,8 @@
 import { Inbox, type LucideIcon } from 'lucide-react';
 import type { HTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import { Center } from '../atoms/layout';
-import { Icon } from '../atoms/icon';
+import { cn } from '@/lib/cn';
+import { Center } from '@/components/atoms/layout';
+import { Icon } from '@/components/atoms/icon';
 
 export interface EmptyStateProps extends Omit<HTMLAttributes<HTMLDivElement>, 'title'> {
   title: ReactNode;

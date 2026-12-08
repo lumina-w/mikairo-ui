@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
+import { cn } from '@/lib/cn';
 
 export type ButtonVariant =
   'primary' | 'secondary' | 'outline' | 'ghost' | 'danger' | 'dangerGhost' | 'ember';

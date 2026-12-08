@@ -1,4 +1,4 @@
-import MoleculesShowcase from './MoleculesShowcase.astro';
+import MoleculesShowcase from '/.storybook-astro/stories/MoleculesShowcase.astro';
 
 export default {
   title: 'Molecules',

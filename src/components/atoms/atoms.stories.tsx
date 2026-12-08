@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import * as controls from './controls.catalog';
-import * as indicators from './indicators.catalog';
-import * as utilities from './utilities.catalog';
+import * as controls from '@/components/atoms/controls.catalog';
+import * as indicators from '@/components/atoms/indicators.catalog';
+import * as utilities from '@/components/atoms/utilities.catalog';
 
 const meta = {
   title: 'Atoms',

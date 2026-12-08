@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
-import { Button } from '../atoms/button';
-import { Dialog } from './dialog';
+import { Button } from '@/components/atoms/button';
+import { Dialog } from '@/components/organisms/dialog';
 
 export interface ConfirmDialogProps {
   open: boolean;

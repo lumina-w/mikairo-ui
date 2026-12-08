@@ -1,6 +1,6 @@
 import { AlertTriangle, Check, Circle, Clock3, Minus, Shield } from 'lucide-react';
 import type { HTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
+import { cn } from '@/lib/cn';
 
 export type DayStatus =
   | 'met'

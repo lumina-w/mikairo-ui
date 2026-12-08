@@ -1,4 +1,4 @@
-import AtomsShowcase from './AtomsShowcase.astro';
+import AtomsShowcase from '/.storybook-astro/stories/AtomsShowcase.astro';
 
 export default {
   title: 'Atoms',

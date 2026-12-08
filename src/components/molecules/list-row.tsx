@@ -1,8 +1,8 @@
 import { ChevronRight, type LucideIcon } from 'lucide-react';
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, HTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import { Icon } from '../atoms/icon';
-import { IconBadge } from '../atoms/indicators';
+import { cn } from '@/lib/cn';
+import { Icon } from '@/components/atoms/icon';
+import { IconBadge } from '@/components/atoms/indicators';
 
 interface ListRowContentProps {
   title: ReactNode;

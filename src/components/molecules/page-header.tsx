@@ -1,8 +1,8 @@
 import type { HTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import { Eyebrow, SectionTitle } from '../atoms/page-primitives';
-import { Inline, Stack } from '../atoms/layout';
-import { SupportingText } from '../atoms/text';
+import { cn } from '@/lib/cn';
+import { Eyebrow, SectionTitle } from '@/components/atoms/page-primitives';
+import { Inline, Stack } from '@/components/atoms/layout';
+import { SupportingText } from '@/components/atoms/text';
 
 export interface PageHeaderProps extends Omit<HTMLAttributes<HTMLElement>, 'title'> {
   title: ReactNode;

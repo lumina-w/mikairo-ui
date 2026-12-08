@@ -8,12 +8,12 @@ for (const file of ['tokens.css', 'theme.css']) {
   copyFileSync(resolve('src/styles', file), resolve(distDir, file));
 }
 const fontsCss = readFileSync(resolve('src/styles/fonts.css'), 'utf8').replaceAll(
-  '../assets/fonts/',
+  '@/assets/fonts/',
   './fonts/',
 );
 writeFileSync(resolve(distDir, 'fonts.css'), fontsCss);
 const loaderCss = readFileSync(resolve('src/styles/components.css'), 'utf8').replaceAll(
-  '../assets/brand/',
+  '@/assets/brand/',
   './brand/',
 );
 writeFileSync(resolve(distDir, 'loader.css'), loaderCss);

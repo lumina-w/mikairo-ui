@@ -1,6 +1,6 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import type { ProgressTone } from './progress-bar';
+import { cn } from '@/lib/cn';
+import type { ProgressTone } from '@/components/atoms/progress-bar';
 
 export interface ProgressRingProps {
   value: number;

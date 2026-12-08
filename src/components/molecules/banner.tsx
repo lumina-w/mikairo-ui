@@ -1,7 +1,7 @@
 import { AlertCircle, CheckCircle2, Info, type LucideIcon } from 'lucide-react';
 import type { HTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import { Icon } from '../atoms/icon';
+import { cn } from '@/lib/cn';
+import { Icon } from '@/components/atoms/icon';
 
 export type BannerTone = 'info' | 'success' | 'warning' | 'error';
 

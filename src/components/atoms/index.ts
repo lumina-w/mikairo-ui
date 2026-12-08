@@ -1,7 +1,12 @@
-export { Button, IconButton } from './button';
-export type { ButtonProps, ButtonSize, ButtonVariant, IconButtonProps } from './button';
-export { Checkbox, Radio, Select, Switch, TextInput } from './form-controls';
-export { TextInput as Input, Textarea, TimeInput } from './form-controls';
+export { Button, IconButton } from '@/components/atoms/button';
+export type {
+  ButtonProps,
+  ButtonSize,
+  ButtonVariant,
+  IconButtonProps,
+} from '@/components/atoms/button';
+export { Checkbox, Radio, Select, Switch, TextInput } from '@/components/atoms/form-controls';
+export { TextInput as Input, Textarea, TimeInput } from '@/components/atoms/form-controls';
 export type {
   CheckboxProps,
   InputProps,
@@ -11,34 +16,56 @@ export type {
   TextInputProps,
   TextareaProps,
   TimeInputProps,
-} from './form-controls';
-export { Separator } from './separator';
-export type { SeparatorProps } from './separator';
-export { Chip } from './chip';
-export type { ChipProps } from './chip';
-export { Icon } from './icon';
-export type { IconProps, IconSize } from './icon';
-export { CategoryDot, categoryColors } from './category-dot';
-export type { CategoryColor, CategoryDotProps } from './category-dot';
-export { ProgressBar } from './progress-bar';
-export type { ProgressBarProps, ProgressTone } from './progress-bar';
-export { ProgressRing } from './progress-ring';
-export type { ProgressRingProps } from './progress-ring';
-export { StreakFlame } from './streak-flame';
-export type { StreakFlameProps } from './streak-flame';
-export { StatusPill } from './status-pill';
-export type { HabitStatus, StatusPillProps } from './status-pill';
-export { Card, Skeleton } from './surfaces';
-export type { CardProps, SkeletonProps } from './surfaces';
-export { SkipLink } from './skip-link';
-export type { SkipLinkProps } from './skip-link';
-export { MikairoIsotype, MikairoLogo } from './brand';
-export type { BrandVariant, LogoVariant, MikairoIsotypeProps, MikairoLogoProps } from './brand';
-export { ActionLink } from './action-link';
-export type { ActionLinkProps } from './action-link';
-export { FieldLabel, FieldMessage, InlineError, Label, RequiredNote } from './labels';
-export type { FieldLabelProps, FieldMessageProps, RequiredNoteProps } from './labels';
-export { Center, Inline, ListItem, OverflowRegion, ResponsiveVisibility, Stack } from './layout';
+} from '@/components/atoms/form-controls';
+export { Separator } from '@/components/atoms/separator';
+export type { SeparatorProps } from '@/components/atoms/separator';
+export { Chip } from '@/components/atoms/chip';
+export type { ChipProps } from '@/components/atoms/chip';
+export { Icon } from '@/components/atoms/icon';
+export type { IconProps, IconSize } from '@/components/atoms/icon';
+export { CategoryDot, categoryColors } from '@/components/atoms/category-dot';
+export type { CategoryColor, CategoryDotProps } from '@/components/atoms/category-dot';
+export { ProgressBar } from '@/components/atoms/progress-bar';
+export type { ProgressBarProps, ProgressTone } from '@/components/atoms/progress-bar';
+export { ProgressRing } from '@/components/atoms/progress-ring';
+export type { ProgressRingProps } from '@/components/atoms/progress-ring';
+export { StreakFlame } from '@/components/atoms/streak-flame';
+export type { StreakFlameProps } from '@/components/atoms/streak-flame';
+export { StatusPill } from '@/components/atoms/status-pill';
+export type { HabitStatus, StatusPillProps } from '@/components/atoms/status-pill';
+export { Card, Skeleton } from '@/components/atoms/surfaces';
+export type { CardProps, SkeletonProps } from '@/components/atoms/surfaces';
+export { SkipLink } from '@/components/atoms/skip-link';
+export type { SkipLinkProps } from '@/components/atoms/skip-link';
+export { MikairoIsotype, MikairoLogo } from '@/components/atoms/brand';
+export type {
+  BrandVariant,
+  LogoVariant,
+  MikairoIsotypeProps,
+  MikairoLogoProps,
+} from '@/components/atoms/brand';
+export { ActionLink } from '@/components/atoms/action-link';
+export type { ActionLinkProps } from '@/components/atoms/action-link';
+export {
+  FieldLabel,
+  FieldMessage,
+  InlineError,
+  Label,
+  RequiredNote,
+} from '@/components/atoms/labels';
+export type {
+  FieldLabelProps,
+  FieldMessageProps,
+  RequiredNoteProps,
+} from '@/components/atoms/labels';
+export {
+  Center,
+  Inline,
+  ListItem,
+  OverflowRegion,
+  ResponsiveVisibility,
+  Stack,
+} from '@/components/atoms/layout';
 export type {
   CenterProps,
   InlineProps,
@@ -49,9 +76,20 @@ export type {
   ResponsiveVisibilityProps,
   SpaceStep,
   StackProps,
-} from './layout';
-export { EmphasisText, IdentifiedText, Note, SupportingText, VisuallyHidden } from './text';
-export type { IdentifiedTextProps, NoteProps, NoteVariant, SupportingTextProps } from './text';
+} from '@/components/atoms/layout';
+export {
+  EmphasisText,
+  IdentifiedText,
+  Note,
+  SupportingText,
+  VisuallyHidden,
+} from '@/components/atoms/text';
+export type {
+  IdentifiedTextProps,
+  NoteProps,
+  NoteVariant,
+  SupportingTextProps,
+} from '@/components/atoms/text';
 export {
   DayStatusMark,
   IconBadge,
@@ -60,7 +98,7 @@ export {
   StreakPill,
   TransactionAmount,
   UnreadIndicator,
-} from './indicators';
+} from '@/components/atoms/indicators';
 export type {
   DayStatus,
   DayStatusMarkProps,
@@ -68,17 +106,17 @@ export type {
   IconBadgeTone,
   StatusTextProps,
   StatusTextTone,
-} from './indicators';
-export { HiddenFileInput } from './hidden-file-input';
-export type { HiddenFileInputProps } from './hidden-file-input';
-export { GoogleMark } from './google-mark';
-export type { GoogleMarkProps } from './google-mark';
-export { AppName, SupportEmail } from './brand-content';
-export type { AppNameProps, SupportEmailProps } from './brand-content';
-export { Eyebrow, PendingValue, Section, SectionTitle } from './page-primitives';
+} from '@/components/atoms/indicators';
+export { HiddenFileInput } from '@/components/atoms/hidden-file-input';
+export type { HiddenFileInputProps } from '@/components/atoms/hidden-file-input';
+export { GoogleMark } from '@/components/atoms/google-mark';
+export type { GoogleMarkProps } from '@/components/atoms/google-mark';
+export { AppName, SupportEmail } from '@/components/atoms/brand-content';
+export type { AppNameProps, SupportEmailProps } from '@/components/atoms/brand-content';
+export { Eyebrow, PendingValue, Section, SectionTitle } from '@/components/atoms/page-primitives';
 export type {
   EyebrowProps,
   PendingValueProps,
   SectionProps,
   SectionTitleProps,
-} from './page-primitives';
+} from '@/components/atoms/page-primitives';

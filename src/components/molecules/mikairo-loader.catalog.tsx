@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { MikairoLoader } from './mikairo-loader';
-import { Modes, Usage } from '../../../.storybook/showcase';
+import { MikairoLoader } from '@/components/molecules/mikairo-loader';
+import { Modes, Usage } from '@sb/showcase';
 
 const meta = {
   title: 'Molecules',
