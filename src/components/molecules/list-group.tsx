@@ -1,7 +1,7 @@
 import type { HTMLAttributes, ReactNode } from 'react';
 import { useId } from 'react';
-import { cn } from '../../lib/cn';
-import { Card } from '../atoms/surfaces';
+import { cn } from '@/lib/cn';
+import { Card } from '@/components/atoms/surfaces';
 
 export interface ListGroupProps extends Omit<HTMLAttributes<HTMLDivElement>, 'title'> {
   title?: ReactNode;

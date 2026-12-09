@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import { Chip } from '../atoms/chip';
+import { cn } from '@/lib/cn';
+import { Chip } from '@/components/atoms/chip';
 
 export interface SegmentOption<Value extends string> {
   value: Value;

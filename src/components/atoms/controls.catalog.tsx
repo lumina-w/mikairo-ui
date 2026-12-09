@@ -12,9 +12,9 @@ import {
   Textarea,
   TextInput,
   TimeInput,
-} from './index';
-import { Icon } from './icon';
-import { Modes, Usage } from '../../../.storybook/showcase';
+} from '@/components/atoms/index';
+import { Icon } from '@/components/atoms/icon';
+import { Modes, Usage } from '@sb/showcase';
 
 const meta = {
   title: 'Atoms',

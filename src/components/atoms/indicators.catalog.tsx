@@ -6,8 +6,8 @@ import {
   Skeleton,
   StatusPill,
   StreakFlame,
-} from './index';
-import { Modes, Usage } from '../../../.storybook/showcase';
+} from '@/components/atoms/index';
+import { Modes, Usage } from '@sb/showcase';
 
 const meta = {
   title: 'Atoms',

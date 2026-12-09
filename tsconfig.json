@@ -16,7 +16,11 @@
     "isolatedModules": true,
     "forceConsistentCasingInFileNames": true,
     "skipLibCheck": true,
-    "noEmit": true
+    "noEmit": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@sb/*": ["./.storybook/*"]
+    }
   },
   "include": [
     "src",

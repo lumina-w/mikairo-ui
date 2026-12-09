@@ -1,8 +1,8 @@
 import { X } from 'lucide-react';
 import { useEffect, useId, useRef, type ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import { IconButton } from '../atoms/button';
-import { Icon } from '../atoms/icon';
+import { cn } from '@/lib/cn';
+import { IconButton } from '@/components/atoms/button';
+import { Icon } from '@/components/atoms/icon';
 
 export interface DialogProps {
   open: boolean;

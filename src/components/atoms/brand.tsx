@@ -7,8 +7,8 @@ import {
   kairoLogo,
   kairoLogoDark,
   kairoLogoOnPrimary,
-} from '../../assets';
-import { cn } from '../../lib/cn';
+} from '@/assets';
+import { cn } from '@/lib/cn';
 
 export type BrandVariant = 'default' | 'dark' | 'mono' | 'on-primary';
 export type LogoVariant = Exclude<BrandVariant, 'mono'>;

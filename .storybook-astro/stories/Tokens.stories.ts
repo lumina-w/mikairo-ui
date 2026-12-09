@@ -1,4 +1,4 @@
-import TokensShowcase from './TokensShowcase.astro';
+import TokensShowcase from '/.storybook-astro/stories/TokensShowcase.astro';
 
 export default {
   title: 'Foundations/Tokens',

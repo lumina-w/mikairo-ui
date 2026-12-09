@@ -1,4 +1,4 @@
-import { googleMark } from '../../assets';
+import { googleMark } from '@/assets';
 
 export interface GoogleMarkProps {
   size?: number;

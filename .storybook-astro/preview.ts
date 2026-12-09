@@ -1,6 +1,6 @@
-import '../src/styles/fonts.css';
-import '../src/styles/tokens.css';
-import './storybook.css';
+import '@/styles/fonts.css';
+import '@/styles/tokens.css';
+import '/.storybook-astro/storybook.css';
 
 const preview = {
   parameters: {

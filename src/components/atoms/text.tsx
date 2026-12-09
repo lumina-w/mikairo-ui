@@ -1,5 +1,5 @@
 import type { HTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
+import { cn } from '@/lib/cn';
 
 export function EmphasisText({ className, ...props }: HTMLAttributes<HTMLElement>) {
   return <strong className={cn('mk-emphasis-text', className)} {...props} />;

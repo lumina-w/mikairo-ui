@@ -1,8 +1,8 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { BarChart3, CalendarDays, CircleCheck, Search, ShieldCheck } from 'lucide-react';
 import { useState } from 'react';
-import { Button } from '../atoms/button';
-import { Stack } from '../atoms/layout';
+import { Button } from '@/components/atoms/button';
+import { Stack } from '@/components/atoms/layout';
 import {
   AccordionItem,
   Banner,
@@ -22,8 +22,8 @@ import {
   TimeField,
   Tooltip,
   TextField,
-} from './index';
-import { Modes, Usage } from '../../../.storybook/showcase';
+} from '@/components/molecules/index';
+import { Modes, Usage } from '@sb/showcase';
 
 const meta = {
   title: 'Molecules',

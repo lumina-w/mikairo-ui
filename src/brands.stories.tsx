@@ -1,14 +1,14 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { CalendarDays, Check, Flame, Search, Sparkles } from 'lucide-react';
-import { MikairoIsotype, MikairoLogo } from './components/atoms/brand';
-import { Icon } from './components/atoms/icon';
-import favicon16 from './assets/pwa/favicon-16.png';
-import favicon32 from './assets/pwa/favicon-32.png';
-import favicon from './assets/pwa/favicon.svg';
-import appleTouch from './assets/pwa/apple-touch-icon.png';
-import icon192 from './assets/pwa/icon-192.png';
-import icon512 from './assets/pwa/icon-512.png';
-import { Modes, Usage } from '../.storybook/showcase';
+import { MikairoIsotype, MikairoLogo } from '@/components/atoms/brand';
+import { Icon } from '@/components/atoms/icon';
+import favicon16 from '@/assets/pwa/favicon-16.png';
+import favicon32 from '@/assets/pwa/favicon-32.png';
+import favicon from '@/assets/pwa/favicon.svg';
+import appleTouch from '@/assets/pwa/apple-touch-icon.png';
+import icon192 from '@/assets/pwa/icon-192.png';
+import icon512 from '@/assets/pwa/icon-512.png';
+import { Modes, Usage } from '@sb/showcase';
 
 const meta = {
   title: 'Foundations/Brands',

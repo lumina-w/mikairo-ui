@@ -1,11 +1,11 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
-import { Button } from '../atoms/button';
-import { Inline } from '../atoms/layout';
-import { ConfirmDialog } from './confirm-dialog';
-import { Dialog } from './dialog';
-import { ToastRegion } from './toast-region';
-import { Modes, Usage } from '../../../.storybook/showcase';
+import { Button } from '@/components/atoms/button';
+import { Inline } from '@/components/atoms/layout';
+import { ConfirmDialog } from '@/components/organisms/confirm-dialog';
+import { Dialog } from '@/components/organisms/dialog';
+import { ToastRegion } from '@/components/organisms/toast-region';
+import { Modes, Usage } from '@sb/showcase';
 
 const meta = {
   title: 'Organisms',

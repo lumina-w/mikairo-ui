@@ -7,10 +7,10 @@ import {
   type MouseEvent,
   type ReactNode,
 } from 'react';
-import { cn } from '../../lib/cn';
-import { Button } from '../atoms/button';
-import { Icon } from '../atoms/icon';
-import { VisuallyHidden } from '../atoms/text';
+import { cn } from '@/lib/cn';
+import { Button } from '@/components/atoms/button';
+import { Icon } from '@/components/atoms/icon';
+import { VisuallyHidden } from '@/components/atoms/text';
 
 export type ToastTone = 'success' | 'info' | 'warning' | 'error';
 

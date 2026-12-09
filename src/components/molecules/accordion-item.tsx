@@ -1,7 +1,7 @@
 import { ChevronDown } from 'lucide-react';
 import { useId, type DetailsHTMLAttributes, type ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import { Icon } from '../atoms/icon';
+import { cn } from '@/lib/cn';
+import { Icon } from '@/components/atoms/icon';
 
 export interface AccordionItemProps extends Omit<
   DetailsHTMLAttributes<HTMLDetailsElement>,

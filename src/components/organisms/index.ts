@@ -1,6 +1,6 @@
-export { ConfirmDialog } from './confirm-dialog';
-export type { ConfirmDialogProps } from './confirm-dialog';
-export { Dialog } from './dialog';
-export type { DialogProps } from './dialog';
-export { ToastRegion } from './toast-region';
-export type { ToastAction, ToastRegionProps, ToastTone } from './toast-region';
+export { ConfirmDialog } from '@/components/organisms/confirm-dialog';
+export type { ConfirmDialogProps } from '@/components/organisms/confirm-dialog';
+export { Dialog } from '@/components/organisms/dialog';
+export type { DialogProps } from '@/components/organisms/dialog';
+export { ToastRegion } from '@/components/organisms/toast-region';
+export type { ToastAction, ToastRegionProps, ToastTone } from '@/components/organisms/toast-region';

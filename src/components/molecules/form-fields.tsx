@@ -6,8 +6,8 @@ import {
   type InputHTMLAttributes,
   type ReactNode,
 } from 'react';
-import { cn } from '../../lib/cn';
-import { FieldMessage, Label } from '../atoms/labels';
+import { cn } from '@/lib/cn';
+import { FieldMessage, Label } from '@/components/atoms/labels';
 import {
   Checkbox,
   Radio,
@@ -17,8 +17,8 @@ import {
   type CheckboxProps,
   type SelectProps,
   type TextInputProps,
-} from '../atoms/form-controls';
-import { Icon } from '../atoms/icon';
+} from '@/components/atoms/form-controls';
+import { Icon } from '@/components/atoms/icon';
 
 export interface TextFieldProps extends Omit<TextInputProps, 'id' | 'invalid'> {
   label: ReactNode;

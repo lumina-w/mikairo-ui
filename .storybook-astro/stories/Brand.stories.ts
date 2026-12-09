@@ -1,4 +1,4 @@
-import BrandShowcase from './BrandShowcase.astro';
+import BrandShowcase from '/.storybook-astro/stories/BrandShowcase.astro';
 
 export default {
   title: 'Foundations/Brand',

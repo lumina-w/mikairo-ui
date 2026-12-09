@@ -1,5 +1,5 @@
 import type { HTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
+import { cn } from '@/lib/cn';
 
 export type SpaceStep = '0' | '1' | '2' | '3' | '4' | '5' | '6' | '8' | '10' | '12';
 

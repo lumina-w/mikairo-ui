@@ -1,9 +1,9 @@
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { ConfirmDialog } from '../src/components/organisms/confirm-dialog';
-import { Dialog } from '../src/components/organisms/dialog';
-import { ToastRegion } from '../src/components/organisms/toast-region';
+import { ConfirmDialog } from '@/components/organisms/confirm-dialog';
+import { Dialog } from '@/components/organisms/dialog';
+import { ToastRegion } from '@/components/organisms/toast-region';
 
 afterEach(() => {
   cleanup();

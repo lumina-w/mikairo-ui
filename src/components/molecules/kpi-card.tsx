@@ -1,9 +1,9 @@
 import type { LucideIcon } from 'lucide-react';
 import type { HTMLAttributes, ReactNode } from 'react';
-import { cn } from '../../lib/cn';
-import { Icon } from '../atoms/icon';
-import { IconBadge } from '../atoms/indicators';
-import { Card } from '../atoms/surfaces';
+import { cn } from '@/lib/cn';
+import { Icon } from '@/components/atoms/icon';
+import { IconBadge } from '@/components/atoms/indicators';
+import { Card } from '@/components/atoms/surfaces';
 
 export interface KpiCardProps extends HTMLAttributes<HTMLDivElement> {
   label: ReactNode;

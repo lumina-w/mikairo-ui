@@ -41,7 +41,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "node scripts/generate-tokens.mjs && vite build && tsc -p tsconfig.build.json && node scripts/copy-styles.mjs",
+    "build": "node scripts/generate-tokens.mjs && vite build && tsc -p tsconfig.build.json && node scripts/copy-styles.mjs && node scripts/rewrite-dist-aliases.mjs",
     "tokens:build": "node scripts/generate-tokens.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "eslint . --max-warnings=0",

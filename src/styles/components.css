@@ -1976,7 +1976,7 @@
 .mk-loader__ring {
   background-color: var(--mk-color-primary);
   inset: 0;
-  mask: url('../assets/brand/kairo-loader-ring.svg') center / contain no-repeat;
+  mask: url('@/assets/brand/kairo-loader-ring.svg') center / contain no-repeat;
   position: absolute;
 }
 
